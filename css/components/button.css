@@ -1,0 +1,16 @@
+.btn-blue {
+  background-color: #8EB8E6;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: white;
+  font-weight:bold;
+  display: inline-block;
+}
+
+avatar.css
+
+.avatar {
+  width: 60px;
+  border-radius: 50%;
+}
